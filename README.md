@@ -18,7 +18,7 @@ This CPU uses 8 bits for its instructions. The first 3 bits are the op code and 
 
 
 # Inspiration
-This Project was heavily inspired by Professor Greg Silber's Tiny CPU. https://www.eecis.udel.edu/~silber/tinycpu/#/home 
+This Project was heavily inspired by Professor Greg Silber's Tiny CPU https://www.eecis.udel.edu/~silber/tinycpu/#/home. 
 I completed this project in tandem with my Machine Organization and Assembly Language course in hopes to deepen my understanding of the topic.
 
 # Components/Example Gates
