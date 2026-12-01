@@ -5,7 +5,7 @@ This Minecraft CPU has 6 instructions,32 registers, and serveral components buil
 | Instruction | ADD | NAND | LDA | STA | LSR | BZR |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Argument | Register | Register | Immediate value -16<=x<=15 | Register | None | Immediate Value |
-| Description | 301 | 283 | 290 | 286 | 289 | 285 |
+| Description | Adds a Register to the Accumulator and stores it in the Accumulator | NANDS a Register with the Accumulator and stores it in the Accumulator | Loads Accumulator with a sign extended version of the immediate value | Stores the Accumulator in a Register | Shifts the value in the Accumulator right one bit | Branches if the Accumulator is zero |
 
 # Encoding
 This CPU uses 8 bits for its instructions. The first 3 bits are the op code and the final 5 are the argument.
