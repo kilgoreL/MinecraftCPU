@@ -10,6 +10,9 @@ This Minecraft CPU has 6 instructions,32 registers, and serveral components buil
 # Encoding
 This CPU uses 8 bits for its instructions. The first 3 bits are the op code and the final 5 are the argument.
 
+| Instruction | NAND | LDA | STA | LSR | BZR | ADD |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Op Code | 001 | 010 | 011| 100 | 101 | 111 |
 
 # Components
 
