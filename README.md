@@ -1,5 +1,5 @@
 # MinecraftCPU
-This Minecraft CPU has 6 instructions,32 registers, and serveral components built for basic arithmetic
+This Minecraft CPU was construct using redstone circuits and boolean logic. It has 6 instructions,32 registers, and serveral components built for basic arithmetic. I completed this project in tandem with my Machine Organization and Assembly Language course in hopes to deepen my understanding of the topic. Although it has low practical use due to its extrmely high clock speed, it served its purpose well and made it much easier to understand how a computer works.
 
 # Instruction Set
 | Instruction | ADD | NAND | LDA | STA | LSR | BZR |
@@ -17,9 +17,8 @@ This CPU uses 8 bits for its instructions. The first 3 bits are the op code and 
 # Components
 
 
-# Inspiration
+# Credits
 This Project was heavily inspired by Professor Greg Silber's Tiny CPU https://www.eecis.udel.edu/~silber/tinycpu/#/home. 
-I completed this project in tandem with my Machine Organization and Assembly Language course in hopes to deepen my understanding of the topic.
 
 # Components/Example Gates
 
