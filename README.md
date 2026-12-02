@@ -20,6 +20,7 @@ This CPU uses 8 bits for its instructions. The first 3 bits are the op code and 
 | Color | 🔴 Red | 🟠 Orange | 🌕 Yellow | 🟢 Green | 🔵 Dark Blue | 🩵 Light Blue | 🟣 Purple | 🩷 Pink |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | ID | Registers | Program Counter | Adder | Accumulator | Instruction Memory | LSR | NANDer | Control Unit |
+| Description | 8-bit Registers used as memory for the program | This holds and increments the program counter by the desired amount | this takes an input from a register and the accumulator and stores it back in the accumulator | This is a special register used to help do arithmetic | Stores the 8-bit instructions that the machine runs | Preforms a logical shift right on the accumulator and stores it back in the accumulator | Takes an input from a register and the Accumulator and returns the NAND result back in the Accumulator | Takes the first 3 bits of the instruction and flips multiplexers to send the signal to other components |
 
 
 # Credits
