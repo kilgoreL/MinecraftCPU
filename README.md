@@ -15,7 +15,7 @@ This CPU uses 8 bits for its instructions. The first 3 bits are the op code and 
 | Op Code | 001 | 010 | 011| 100 | 101 | 111 |
 
 # Components
-
+<img width="2560" height="1440" alt="Labeled MinecraftCPU" src="https://github.com/user-attachments/assets/416b93b5-5b1a-464d-9850-eed85eb70f7a" />
 
 # Credits
 This Project was heavily inspired by Professor Greg Silber's Tiny CPU https://www.eecis.udel.edu/~silber/tinycpu/#/home. 
