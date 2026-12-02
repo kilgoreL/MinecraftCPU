@@ -1,14 +1,12 @@
-
-
+# AND
 
 <img width="1470" height="956" alt="Image" src="https://github.com/user-attachments/assets/d2fa6df3-997f-4e0c-8b2e-fd6f05398a7c" />
-#AND FRONT
+
 
 
 <img width="1470" height="956" alt="Image" src="https://github.com/user-attachments/assets/de341e7e-4faa-4f5e-b2b6-9814d457a87c" />
-#AND ABOVE
 
-
+# OR
 <img width="1470" height="956" alt="Image" src="https://github.com/user-attachments/assets/9f7a0b7f-908f-4946-a8d6-edcae65b1e86" />
 #OR FRONT
 
