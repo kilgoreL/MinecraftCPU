@@ -17,7 +17,7 @@ This CPU uses 8 bits for its instructions. The first 3 bits are the op code and 
 # Components
 <img width="2560" height="1440" alt="Labeled MinecraftCPU" src="https://github.com/user-attachments/assets/416b93b5-5b1a-464d-9850-eed85eb70f7a" />
 
-| Color | Red | Orange | Yellow | Green | Dark Blue | Light Blue | Purple | Pink |
+| Color | 🔴 Red | 🟠 Orange | 🌕 Yellow | 🟢 Green | 🔵 Dark Blue | 🩵 Light Blue | 🟣 Purple | 🩷 Pink |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | ID | Registers | Program Counter | Adder | Accumulator | Instruction Memory | LSR | NANDer | Control Unit |
 
